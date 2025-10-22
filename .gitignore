@@ -1,0 +1,10 @@
+# Ignore log files
+deployment_*.log
+
+# Ignore SSH keys
+*.pem
+
+# Ignore system files
+*.swp
+*.bak
+.DS_Store
